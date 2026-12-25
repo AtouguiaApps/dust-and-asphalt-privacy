@@ -16,41 +16,119 @@
 </head>
 <body>
 <h1>Privacy Policy — Dust and Asphalt</h1>
-<p><em>Last updated: 23 December 2026</em></p>
+<p><em>Last updated: 25 December 2026</em></p>
 
-<p>Dust and Asphalt is a motorcycle navigation app by Atouguia Apps.
-There is no account and no sign-in. Your routes, tours, recordings
-and settings are stored on your iPhone, not on our servers — we do
-not run servers that collect your data.</p>
+<p>Dust and Asphalt has no account, no adverts and no tracking, and the
+developer runs no server that receives your data. The app does talk to
+Apple, TomTom and OpenFreeMap for maps, search and routes — some of
+that happens automatically, such as nearby place pins and map tiles,
+not only when you tap something. Here is exactly what, in plain
+words.</p>
 
 <h2>Location</h2>
-<p>The app uses your location to show where you are on the map,
-navigate routes and tracks, and — only if you turn recording on —
-record your rides. Background location is used only while a ride or
-recording you started is running.</p>
+<p>Location is used on this device to show you on the map, navigate
+and record. Your most recent position and the time of that fix are
+saved in the app's settings on this phone, so the map can centre on
+where you last were (with its age shown) instead of waiting for a
+fresh fix. Each new fix overwrites it; it stays until then or until
+you delete the app, and like other app settings it can be included in
+your device backup. Location is sent off the device only in the
+specific cases below. Only while you use the app, except as described
+below.</p>
 
-<h2>What leaves your phone, and why</h2>
-<p>Some features need outside services to work. When you use them, the
-minimum needed is sent to that service:</p>
-<ul>
-  <li><strong>Apple Maps (MapKit)</strong> — map display, place search
-  and Fastest routing. The area you are viewing or searching, and route
-  start, destination and waypoints, are sent to Apple.</li>
-  <li><strong>OpenStreetMap-based maps</strong> — map tiles for the
-  area you view or download for offline use are requested from the tile
-  provider, which necessarily sees which map area was requested.</li>
-  <li><strong>TomTom</strong> — Scenic and Curvy routing. Route start,
-  destination and waypoints are sent to TomTom to calculate the
-  route.</li>
-</ul>
-<p>We do not sell your data, we do not use it for advertising, and we
-do not track you across other apps or websites.</p>
+<h2>Background location</h2>
+<p>While a ride is started or a recording is running, the app can
+keep using your location with the screen locked, so navigation and
+recording carry on like Apple Maps. It stops the moment the ride or
+recording ends. It never runs in the background at any other time —
+not while exploring, not in Settings, not when the app is idle. If
+you do not allow it, navigation and recording pause when the screen
+locks, and the app warns you when you come back.</p>
 
-<h2>Your data on your phone</h2>
-<p>Imported GPX files, saved routes and favourites, recorded rides,
-downloaded offline maps and settings stay in the app on your iPhone.
-Deleting the app deletes them. Exporting a route or recording (for
-example as a GPX file) only happens when you choose to share it.</p>
+<h2>Apple Maps (Fastest, search, nearby places and Apple map tiles)</h2>
+<p>When Fastest directions are calculated, your precise start point
+(often your current location), destination and any waypoints are sent
+to Apple. When you type a place search, the search words and the area
+being searched are sent to Apple. Nearby place pins are searched
+automatically: the categories you have switched on in Settings &gt;
+Maps &gt; Points of Interest are searched with Apple around your
+precise current position when the Ride map is showing and as your
+position changes, even though you did not type anything. Apple map
+tiles for the area you view are also requested from Apple, which
+reveals the approximate area on screen. Apple's own privacy policy
+covers what Apple does with those requests.</p>
+
+<h2>TomTom (Scenic and Curvy)</h2>
+<p>Scenic and Curvy are part of the app — you do not need a TomTom
+account or key. When Scenic or Curvy options are calculated,
+including for the preview and for reroutes, your precise start point
+(often your current location), destination and the route waypoints
+the route must pass through — for an imported Route or a favourite,
+the waypoints from that file or saved route — plus your vehicle
+choice (Motorcycle or Car) and avoid options are sent to TomTom,
+together with the app's own service credential so TomTom knows the
+request comes from Dust and Asphalt. Once calculated, the route rides
+offline. Fastest never goes to TomTom. TomTom's privacy policy covers
+what TomTom does with those requests.</p>
+
+<h2>OpenStreetMap mode (tiles served by OpenFreeMap)</h2>
+<p>Map style and tile requests for the area you view — including
+areas you download as offline packs — go to OpenFreeMap, which
+necessarily sees the requested area and your IP address, as any map
+server does. That reveals the approximate area on screen, or the area
+of a pack you download. Map data © OpenStreetMap contributors.</p>
+
+<h2>Offline Only</h2>
+<p>With Offline Only on, the app stops its own network requests for
+search, directions, Scenic/Curvy calculations, OpenStreetMap tiles
+and pack downloads, and pauses a pack left downloading, including
+after relaunch. Requests already in flight when it is turned on may
+still finish. Apple Maps tiles are requested by iOS/MapKit, not by
+the app, and may still load while Offline Only is on. Downloaded
+packs and already-calculated routes keep working.</p>
+
+<h2>Rides, recordings, GPX files, favourite routes and settings</h2>
+<p>These are stored on this device only, unless you export or share
+them yourself. Saved rides use iOS file protection, and settings and
+the in-progress recording journal use the standard iOS protection for
+app data — some of that data can be accessible while the phone is
+locked after it has been unlocked once, which recording and
+navigation with the screen locked rely on, so locking the phone is
+not a guarantee that every file is unreadable. If you back up this
+phone (iCloud or a computer), that backup can include this app data —
+rides, recordings and their journals, photos, favourites, imported
+files, settings, your saved last position and any diagnostics logs —
+under Apple's backup terms; the developer has no access to your
+backup. Temporary GPX exports created when you share or export a ride
+are excluded from backup and are deleted automatically after a
+week.</p>
+
+<h2>Photos</h2>
+<p>A photo you attach to a recorded ride is copied into the app
+as-is, so any metadata embedded in the original photo file — such as
+the time it was taken or a location saved in the photo by the camera
+— is kept in that copy. It is stored on this device, can be included
+in your device backup as above, and the app does not upload it or
+include it in GPX exports.</p>
+
+<h2>Diagnostics (off by default)</h2>
+<p>If you turn the session log on, it records timestamped ride
+events, including your route, to a file in the app. The app never
+sends it anywhere automatically; it only leaves the phone if you tap
+Share log and choose where it goes. Like other app data it may be
+included in your device backup. Logs are capped and deleted
+automatically after 7 days or the newest 10 rides.</p>
+
+<h2>Voice guidance</h2>
+<p>Directions are spoken on this device, from the route already
+calculated. Nothing is recorded, and no microphone is used.</p>
+
+<h2>No account, no advertising, no tracking</h2>
+<p>The app has no account and no sign-in. The app shows no adverts
+and does not track you. The developer receives none of the data above
+— route and search requests go directly from your phone to Apple or
+TomTom, and map tiles directly to Apple or OpenFreeMap. We do not
+sell your data.</p>
 
 <h2>TestFlight feedback</h2>
 <p>If you test Dust and Asphalt through TestFlight and send feedback,
@@ -58,7 +136,7 @@ Apple passes your feedback — and any screenshot or crash information
 you include — to us so we can fix problems.</p>
 
 <h2>Contact</h2>
-<p>Support and privacy questions:
+<p>Contact for support and privacy questions:
 <a href="mailto:atouguiaapps@outlook.com">atouguiaapps@outlook.com</a></p>
 
 <h2>Changes</h2>
